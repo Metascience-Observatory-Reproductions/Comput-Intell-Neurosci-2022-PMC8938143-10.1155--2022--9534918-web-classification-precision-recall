@@ -1,0 +1,11 @@
+Serial number,Page genre,Number of training samples,Number of test samples
+1,Game,521,236
+2,Video,365,187
+3,Newspapers,352,142
+4,Transportation and Tourism,452,256
+5,Medical health,476,219
+6,Job search,325,203
+7,Finance and Finance,403,174
+8,Physical education,389,186
+9,Educational culture,628,264
+Total,,3911,1867
